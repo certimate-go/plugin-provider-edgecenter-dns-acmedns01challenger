@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "edgecenter-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "permanentApiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.edgecenter-dns.access.permanentApiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

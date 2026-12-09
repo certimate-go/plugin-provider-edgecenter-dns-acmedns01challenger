@@ -1,0 +1,6 @@
+{
+  "plugin.edgecenter-dns.name": "EdgeCenter",
+  "plugin.edgecenter-dns.description": "ACME DNS-01 via EdgeCenter.",
+  "plugin.edgecenter-dns.access.permanentApiToken": "Permanent API token (https://edgecenter.ru/blog/permanent-api-token-explained/)",
+  "plugin.edgecenter-dns.config.httpTimeout": "API request timeout in seconds"
+}

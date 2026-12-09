@@ -1,0 +1,6 @@
+{
+  "plugin.edgecenter-dns.name": "EdgeCenter",
+  "plugin.edgecenter-dns.description": "通过 EdgeCenter 完成 ACME DNS-01 验证。",
+  "plugin.edgecenter-dns.access.permanentApiToken": "永久 API 令牌",
+  "plugin.edgecenter-dns.config.httpTimeout": "HTTP 超时"
+}
